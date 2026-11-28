@@ -43,3 +43,5 @@ body{background:var(--bg)}header{background:#0b1528;border-bottom-color:#35465e}
 #app .operation-log>summary:active{color:#ffdc94;transform:scale(.985)}
 #app button:focus-visible,#app summary:focus-visible,.share-dialog button:focus-visible{outline:2px solid #ffe1a1;outline-offset:3px}
 @media(prefers-reduced-motion:reduce){#app button,#app summary,.share-dialog button,.share-option{transition:none}#app button:active,#app summary:active,.share-dialog button:active,.share-option:active{transform:none}}
+
+#app .assignment form select{display:block;width:100%;background:#0a1528;color:#f6f8ff;border:1px solid #758eac;border-radius:9px;padding:10px;margin:5px 0;font:inherit;font-size:15px;box-sizing:border-box}
