@@ -1,0 +1,13 @@
+/admin/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  X-Frame-Options: DENY
+  X-Robots-Tag: noindex, nofollow
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://rnidgyicbocrlrhofnzv.supabase.co; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'
+/admin/sw.js
+  Cache-Control: no-cache
+/admin/index.html
+  Cache-Control: no-cache
+
+/admin/
+  Cache-Control: no-cache
