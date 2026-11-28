@@ -14,3 +14,5 @@
 #mfaQR{display:block;max-width:100%;height:auto;background:white;padding:10px;border-radius:8px;margin:12px auto}
 #mfaSetup summary{cursor:pointer;color:var(--gold)}
 #mfaRestart{display:block;margin:12px 0!important}
+
+#mfaQR{width:min(320px,100%);height:auto;aspect-ratio:1;object-fit:contain;padding:0;background:#fff;image-rendering:pixelated}#mfaQR[hidden]{display:none!important}
