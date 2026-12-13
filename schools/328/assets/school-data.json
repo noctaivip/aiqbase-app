@@ -1,0 +1,36 @@
+{
+  "number": 328,
+  "city": "Tashkent",
+  "district": "Mirabad",
+  "address": "Gospitalniy 8 (map: 8/1)",
+  "officialApproval": false,
+  "schoolConfirmed": false,
+  "languagesReported": [
+    "uz",
+    "ru"
+  ],
+  "englishMedium": null,
+  "classCounts": null,
+  "studentCount": 1448,
+  "roomCounts": null,
+  "clubsConfirmed": null,
+  "shifts": null,
+  "admissionDates": null,
+  "sources": [
+    "https://talimtelekanali.uz/uz/maktablar/davlat/toshkent-shahri/mirobod-tumani/",
+    "https://www.goldenpages.uz/company/?Id=46899",
+    "https://www.yellowpages.uz/kompaniya/obscheobrazovatelnaya-srednyaya-shkola-328",
+    "https://edustats.uz/maktab/488/",
+    "https://t.me/s/TALIMDAN_ISH_TOPISH?before=2843",
+    "https://www.tsuull.uz/uz/content/ozbek-tili-va-adabiyoti-yonalishi-talabalari-amaliyot-jarayoni-organildi",
+    "https://tsuull.uz/uz/content/42-talim-shakli-nazariya-va-amaliyotning-uygunligi",
+    "https://yandex.uz/maps/org/236010907491/",
+    "https://g-l.uz/uz/uchebnyy-centr-tashkent/",
+    "https://www.schoolandcollegelistings.com/UZ/Tashkent/815619018817904/328-maktab"
+  ],
+  "teacherCount": 90,
+  "statisticsAsOf": "2026-11-25",
+  "phone": "+998712526035",
+  "secondaryPhone": "+998998712526",
+  "email": "328aktab@mail.ru"
+}

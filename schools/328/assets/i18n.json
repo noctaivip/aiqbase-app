@@ -1,0 +1,446 @@
+{
+  "uz": {
+    "name": "328-sonli maktab",
+    "sub": "Toshkent shahri · Mirobod tumani",
+    "demo": "Taqdimot namunasi · maktab tasdiqlashi kutilmoqda",
+    "nav": [
+      "Bosh sahifa",
+      "Ta’lim",
+      "Maktab muhiti",
+      "Qabul",
+      "Aloqa"
+    ],
+    "tag": "OTA-ONALAR UCHUN YAGONA AXBOROT MAKONI",
+    "hero": "Farzandingiz kelajagi shu yerdan boshlanadi.",
+    "lead": "Maktab bilan tanishing, ta’lim tillari va imkoniyatlarini o‘rganing, qabulga tayyorlaning.",
+    "admit": "Qabul bo‘yicha yo‘riqnoma",
+    "tour": "Maktab bilan tanishish",
+    "art": "Konseptual illyustratsiya — haqiqiy bino fotosurati emas",
+    "facts": [
+      "Davlat maktabi",
+      "Mirobod tumani",
+      "O‘zbek va rus tillari*"
+    ],
+    "factsNote": "* Vakansiya e’lonlarida o‘zbek va rus sinflari tilga olingan; bo‘sh joylarni aniqlashtiring.",
+    "overview": "Maktab haqida",
+    "overviewText": "328-sonli umumiy o‘rta ta’lim maktabi Toshkent shahrining Mirobod tumanida joylashgan. Ushbu sahifa ota-onaga ongli tanlov qilish uchun kerakli ma’lumotlarni bir joyda jamlaydi.",
+    "quick": "Sizga nima kerak?",
+    "quickLabels": [
+      "Ta’lim tillari",
+      "To‘garaklar va sport",
+      "Xonalar va sharoit",
+      "Qabul va hujjatlar"
+    ],
+    "education": "Ta’lim yo‘nalishlari",
+    "educationIntro": "Sinf darajasi, ta’lim tili va bo‘sh o‘rinlarni maktab bilan aniqlashtiring.",
+    "levels": [
+      "Boshlang‘ich · 1–4-sinflar",
+      "O‘rta · 5–9-sinflar",
+      "Yuqori · 10–11-sinflar"
+    ],
+    "langTitle": "Ta’lim tillari",
+    "langs": [
+      "O‘zbek tili",
+      "Rus tili",
+      "Ingliz tilida ta’lim"
+    ],
+    "langNotes": [
+      "Vakansiya e’lonlarida tilga olingan",
+      "Vakansiya e’lonlarida tilga olingan",
+      "Tasdiqlanmagan; fan sifatida o‘qitilishi alohida aniqlanadi"
+    ],
+    "pending": "Aniqlashtiriladi",
+    "classNote": "Sinflar, smenalar va bo‘sh joylar maktabdan aniqlashtiriladi.",
+    "clubs": "To‘garaklar va qo‘shimcha mashg‘ulotlar",
+    "clubsIntro": "Quyidagi yo‘nalishlar — maktabdan ma’lumot olish uchun katalog, mavjud to‘garaklar ro‘yxati emas.",
+    "filters": [
+      "Barchasi",
+      "Sport",
+      "Fan va texnologiya",
+      "Ijod va tillar"
+    ],
+    "clubNames": [
+      "Futbol",
+      "Basketbol",
+      "Voleybol",
+      "Taekvondo",
+      "Shaxmat",
+      "Robototexnika",
+      "Matematika",
+      "Ingliz tili",
+      "Musiqa va san’at"
+    ],
+    "fac": "Maktab muhiti",
+    "facIntro": "Har bir maktab uchun bir xil shaffof infratuzilma pasporti.",
+    "rooms": [
+      "O‘quv xonalari",
+      "Informatika xonasi",
+      "Fan laboratoriyalari",
+      "Kutubxona",
+      "Sport zali va maydon",
+      "Oshxona",
+      "Tibbiy xona",
+      "Kirish va qulaylik",
+      "Xavfsizlik va sanitariya"
+    ],
+    "roomNotes": [
+      "Xonalar soni va sig‘imi",
+      "Kompyuterlar va internet",
+      "Jihozlar va xavfsizlik",
+      "Fond va ish vaqti",
+      "Jihozlar va mashg‘ulotlar",
+      "Menyu va ovqatlanish",
+      "Tibbiy yordam tartibi",
+      "Pandus va moslashtirilgan sharoit",
+      "Kirish tartibi va gigiyena"
+    ],
+    "photo": "Maktabga nazar",
+    "photoText": "Universitet 2022 va 2026-yillarda kirish fotosuratlarini e’lon qilgan. Rasmiy nashrdan oldin foydalanishni kelishib oling.",
+    "photoLink": "Manbadagi haqiqiy suratni ko‘rish",
+    "admission": "Maktabga qabul",
+    "admissionIntro": "Bu tayyorgarlik ro‘yxati, rasmiy ariza emas. Talablar va sanalarni maktab yoki davlat portali orqali tekshiring.",
+    "steps": [
+      "Hudud va biriktirilgan maktabni aniqlash",
+      "Kerakli sinf va ta’lim tilini tanlash",
+      "Hujjatlar va qabul muddatini tekshirish",
+      "Maktab yoki davlat portali orqali murojaat qilish"
+    ],
+    "checkTitle": "Shaxsiy tayyorgarlik ro‘yxati",
+    "checks": [
+      "Farzandimning sinfini aniqladim",
+      "Ta’lim tilini tanladim",
+      "Maktab hududi va bo‘sh o‘rinlarni tekshirdim",
+      "Hujjatlar talabini aniqladim",
+      "Qabul uchun rasmiy murojaat qildim"
+    ],
+    "portal": "Davlat xizmatlari portali",
+    "faq": "Ko‘p beriladigan savollar",
+    "qs": [
+      "Bo‘sh o‘rinlar bormi?",
+      "Qaysi smenada o‘qish mumkin?",
+      "To‘garaklar pullikmi?",
+      "Maktabga qanday boraman?"
+    ],
+    "ans": [
+      "Bo‘sh o‘rinlar haqida tasdiqlangan ma’lumot hali yo‘q. Maktab bilan bog‘laning.",
+      "Smenalar va jadval maktab tomonidan tasdiqlanadi.",
+      "Narxlar va mavjud mashg‘ulotlar haqida maktabdan so‘rang.",
+      "Manzil va xarita havolasi aloqa bo‘limida."
+    ],
+    "contact": "Aloqa va manzil",
+    "address": "Toshkent, Mirobod tumani, Gospital mavzesi, 8",
+    "phone": "Ma’lumotnomalardagi telefonlar (tekshirish kerak)",
+    "map": "Xaritada ochish",
+    "sources": "Ma’lumot manbalari",
+    "sourceNote": "Rasmiy e’lon qilishdan oldin ma’lumotlar, fotosuratlar va aloqa raqamlari maktab bilan tasdiqlanishi zarur.",
+    "install": "Ilovani o‘rnatish",
+    "installTitle": "Maktab ilovasi",
+    "installText": "Maktab ma’lumotlari, qabul ro‘yxati va aloqa har doim yoningizda.",
+    "installHelp": "Android: Chrome menyusida «Ilovani o‘rnatish» yoki «Bosh ekranga qo‘shish». iPhone: Safari → Ulashish → Bosh ekranga. HTTPS orqali oching.",
+    "openApp": "Ilovani ochish",
+    "close": "Yopish",
+    "search": "Yo‘nalishlarni qidirish",
+    "empty": "Mos yo‘nalish topilmadi",
+    "offline": "Internet yo‘q. Saqlangan ma’lumotlar ko‘rsatilmoqda.",
+    "back": "Veb-sayt",
+    "done": "bajarildi",
+    "foot": "Maktablar uchun yagona raqamli namuna",
+    "privacy": "Shaxsiy ro‘yxat faqat qurilmangizda saqlanadi. Sayt bolalarning shaxsiy ma’lumotlarini yig‘maydi."
+  },
+  "ru": {
+    "name": "Школа №328",
+    "sub": "Ташкент · Мирабадский район",
+    "demo": "Презентационный образец · ожидает согласования школы",
+    "nav": [
+      "Главная",
+      "Обучение",
+      "Среда",
+      "Поступление",
+      "Контакты"
+    ],
+    "tag": "ЕДИНОЕ ИНФОРМАЦИОННОЕ ПРОСТРАНСТВО ДЛЯ РОДИТЕЛЕЙ",
+    "hero": "Будущее вашего ребёнка начинается здесь.",
+    "lead": "Познакомьтесь со школой, изучите языки обучения и возможности развития, подготовьтесь к поступлению.",
+    "admit": "Как поступить",
+    "tour": "Познакомиться со школой",
+    "art": "Концептуальная иллюстрация — не фотография реального здания",
+    "facts": [
+      "Государственная школа",
+      "Мирабадский район",
+      "Русский и узбекский*"
+    ],
+    "factsNote": "* Русские и узбекские классы упоминаются в объявлениях о вакансиях; наличие мест уточняется.",
+    "overview": "О школе",
+    "overviewText": "Общеобразовательная школа №328 расположена в Мирабадском районе Ташкента. Здесь собрана информация, которая помогает родителям осознанно выбирать школу и готовиться к поступлению.",
+    "quick": "Что вас интересует?",
+    "quickLabels": [
+      "Языки обучения",
+      "Кружки и спорт",
+      "Кабинеты и условия",
+      "Приём и документы"
+    ],
+    "education": "Образовательные направления",
+    "educationIntro": "Уточните ступень обучения, язык класса и наличие свободных мест в администрации школы.",
+    "levels": [
+      "Начальная школа · 1–4 классы",
+      "Средняя школа · 5–9 классы",
+      "Старшая школа · 10–11 классы"
+    ],
+    "langTitle": "Языки обучения",
+    "langs": [
+      "Узбекский язык",
+      "Русский язык",
+      "Обучение на английском"
+    ],
+    "langNotes": [
+      "Упоминается в объявлениях о вакансиях",
+      "Упоминается в объявлениях о вакансиях",
+      "Не подтверждено; английский как предмет уточняется отдельно"
+    ],
+    "pending": "Уточняется",
+    "classNote": "Количество классов, смены и свободные места уточняются у администрации.",
+    "clubs": "Кружки и дополнительные занятия",
+    "clubsIntro": "Это каталог направлений для уточнения, а не перечень реально действующих секций школы.",
+    "filters": [
+      "Все",
+      "Спорт",
+      "Наука и технологии",
+      "Творчество и языки"
+    ],
+    "clubNames": [
+      "Футбол",
+      "Баскетбол",
+      "Волейбол",
+      "Тхэквондо",
+      "Шахматы",
+      "Робототехника",
+      "Математика",
+      "Английский язык",
+      "Музыка и искусство"
+    ],
+    "fac": "Школьная среда",
+    "facIntro": "Единый прозрачный паспорт инфраструктуры для каждой школы.",
+    "rooms": [
+      "Учебные кабинеты",
+      "Кабинет информатики",
+      "Научные лаборатории",
+      "Библиотека",
+      "Спортзал и площадка",
+      "Столовая",
+      "Медицинский кабинет",
+      "Вход и доступность",
+      "Безопасность и санитария"
+    ],
+    "roomNotes": [
+      "Количество и вместимость",
+      "Компьютеры и интернет",
+      "Оборудование и безопасность",
+      "Фонд и часы работы",
+      "Оснащение и занятия",
+      "Меню и организация питания",
+      "Порядок медицинской помощи",
+      "Пандус и адаптированная среда",
+      "Пропускной режим и гигиена"
+    ],
+    "photo": "Взгляд на школу",
+    "photoText": "Университет опубликовал фотографии входа в 2022 и 2026 годах. Перед официальной публикацией согласуйте использование снимков.",
+    "photoLink": "Посмотреть реальную фотографию в источнике",
+    "admission": "Поступление в школу",
+    "admissionIntro": "Это памятка для подготовки, не официальное заявление. Требования и даты проверяйте в школе или на портале госуслуг.",
+    "steps": [
+      "Уточните территорию и закреплённую школу",
+      "Выберите класс и язык обучения",
+      "Проверьте документы и сроки приёма",
+      "Обратитесь в школу или через госуслуги"
+    ],
+    "checkTitle": "Личный список подготовки",
+    "checks": [
+      "Определил класс ребёнка",
+      "Выбрал язык обучения",
+      "Уточнил территорию и свободные места",
+      "Проверил требования к документам",
+      "Подал официальное обращение"
+    ],
+    "portal": "Портал государственных услуг",
+    "faq": "Частые вопросы",
+    "qs": [
+      "Есть ли свободные места?",
+      "В какую смену учатся дети?",
+      "Платные ли кружки?",
+      "Как добраться до школы?"
+    ],
+    "ans": [
+      "Подтверждённых сведений пока нет. Свяжитесь со школой.",
+      "Смены и расписание должны быть подтверждены школой.",
+      "Уточните стоимость и наличие занятий в администрации.",
+      "Адрес и ссылка на карту находятся в разделе контактов."
+    ],
+    "contact": "Контакты и адрес",
+    "address": "Ташкент, Мирабадский район, массив Госпитальный, 8",
+    "phone": "Телефоны из справочников (требуют проверки)",
+    "map": "Открыть на карте",
+    "sources": "Источники информации",
+    "sourceNote": "До официальной публикации сведения, фотографии и телефоны необходимо согласовать с администрацией школы.",
+    "install": "Установить приложение",
+    "installTitle": "Школа всегда рядом",
+    "installText": "Информация о школе, памятка поступления и контакты — на вашем телефоне.",
+    "installHelp": "Android: меню Chrome → «Установить приложение» или «Добавить на главный экран». iPhone: Safari → «Поделиться» → «На экран Домой». Откройте сайт по HTTPS.",
+    "openApp": "Открыть приложение",
+    "close": "Закрыть",
+    "search": "Найти направление",
+    "empty": "Направления не найдены",
+    "offline": "Нет интернета. Показаны сохранённые данные.",
+    "back": "Веб-сайт",
+    "done": "выполнено",
+    "foot": "Единый цифровой образец для школ",
+    "privacy": "Личный список хранится только на устройстве. Сайт не собирает персональные данные детей."
+  },
+  "en": {
+    "name": "School No. 328",
+    "sub": "Tashkent · Mirabad district",
+    "demo": "Presentation prototype · school approval pending",
+    "nav": [
+      "Home",
+      "Learning",
+      "Campus",
+      "Admissions",
+      "Contact"
+    ],
+    "tag": "ONE INFORMATION SPACE FOR PARENTS",
+    "hero": "Your child’s future starts here.",
+    "lead": "Explore the school, discover learning languages and development opportunities, and prepare for admission.",
+    "admit": "Admission guide",
+    "tour": "Explore the school",
+    "art": "Concept illustration — not a photograph of the actual building",
+    "facts": [
+      "Public school",
+      "Mirabad district",
+      "Uzbek and Russian*"
+    ],
+    "factsNote": "* Russian and Uzbek classes are mentioned in vacancy adverts; confirm availability.",
+    "overview": "About the school",
+    "overviewText": "General education school No. 328 is located in Mirabad district, Tashkent. This page brings together information parents need to make an informed choice and prepare for admission.",
+    "quick": "What are you looking for?",
+    "quickLabels": [
+      "Learning languages",
+      "Clubs and sports",
+      "Facilities",
+      "Admission and documents"
+    ],
+    "education": "Learning pathways",
+    "educationIntro": "Confirm the grade, teaching language and available places with the school.",
+    "levels": [
+      "Primary · Grades 1–4",
+      "Middle · Grades 5–9",
+      "Upper · Grades 10–11"
+    ],
+    "langTitle": "Teaching languages",
+    "langs": [
+      "Uzbek",
+      "Russian",
+      "English-medium instruction"
+    ],
+    "langNotes": [
+      "Mentioned in vacancy advertisements",
+      "Mentioned in vacancy advertisements",
+      "Not confirmed; English as a subject is a separate question"
+    ],
+    "pending": "To be confirmed",
+    "classNote": "Class counts, shifts and available places require confirmation by the school.",
+    "clubs": "Clubs and additional activities",
+    "clubsIntro": "These are categories to enquire about, not a list of active school clubs.",
+    "filters": [
+      "All",
+      "Sports",
+      "Science & technology",
+      "Arts & languages"
+    ],
+    "clubNames": [
+      "Football",
+      "Basketball",
+      "Volleyball",
+      "Taekwondo",
+      "Chess",
+      "Robotics",
+      "Mathematics",
+      "English",
+      "Music & arts"
+    ],
+    "fac": "Campus and facilities",
+    "facIntro": "A consistent, transparent facilities profile for every school.",
+    "rooms": [
+      "Classrooms",
+      "Computer room",
+      "Science laboratories",
+      "Library",
+      "Gym and sports grounds",
+      "Canteen",
+      "Medical room",
+      "Entrance and accessibility",
+      "Safety and sanitation"
+    ],
+    "roomNotes": [
+      "Number and capacity",
+      "Computers and internet",
+      "Equipment and safety",
+      "Collection and opening hours",
+      "Equipment and activities",
+      "Menu and meal arrangements",
+      "Medical support procedure",
+      "Ramps and adapted facilities",
+      "Access control and hygiene"
+    ],
+    "photo": "A look at the school",
+    "photoText": "The university published entrance photographs in 2022 and 2026. Obtain permission before official publication.",
+    "photoLink": "View the actual photograph at its source",
+    "admission": "School admission",
+    "admissionIntro": "This is a preparation guide, not an official application. Check requirements and dates with the school or public services portal.",
+    "steps": [
+      "Check the school catchment area",
+      "Choose a grade and teaching language",
+      "Check documents and admission dates",
+      "Apply through the school or public services"
+    ],
+    "checkTitle": "Personal preparation checklist",
+    "checks": [
+      "I have identified the grade",
+      "I have chosen the teaching language",
+      "I checked the catchment area and places",
+      "I checked document requirements",
+      "I submitted an official application"
+    ],
+    "portal": "Public services portal",
+    "faq": "Frequently asked questions",
+    "qs": [
+      "Are places available?",
+      "Which school shift is available?",
+      "Do clubs charge fees?",
+      "How do I reach the school?"
+    ],
+    "ans": [
+      "There is no confirmed information yet. Contact the school.",
+      "School shifts and schedules need confirmation.",
+      "Ask the administration about availability and fees.",
+      "The address and map link are in Contact."
+    ],
+    "contact": "Contact and location",
+    "address": "8 Gospitalniy microdistrict, Mirabad district, Tashkent, Uzbekistan",
+    "phone": "Directory phone numbers (verification required)",
+    "map": "Open map",
+    "sources": "Information sources",
+    "sourceNote": "Information, photographs and contact numbers must be approved by the school before official publication.",
+    "install": "Install app",
+    "installTitle": "School at your fingertips",
+    "installText": "School information, admission checklist and contacts on your phone.",
+    "installHelp": "Android: Chrome menu → Install app or Add to Home screen. iPhone: Safari → Share → Add to Home Screen. Open the website over HTTPS.",
+    "openApp": "Open app",
+    "close": "Close",
+    "search": "Find an activity",
+    "empty": "No matching activities",
+    "offline": "Offline. Showing saved information.",
+    "back": "Website",
+    "done": "completed",
+    "foot": "A shared digital prototype for schools",
+    "privacy": "The checklist stays on your device. This site does not collect children’s personal data."
+  }
+}
