@@ -11,3 +11,20 @@
 
 /admin/
   Cache-Control: no-cache
+
+/schools/328
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-p8otmcK0HMLz+zBi62a83CnVvIWAZ7FPZbZOS69vIOY=' 'sha256-wJcsW2lPXuocpwbtsMhKZid854vVzNJjA3j8HLskG/M='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tsuull.uz; connect-src 'self'; frame-src https://yandex.uz; worker-src 'self'; manifest-src 'self'; font-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+
+/schools/328/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-p8otmcK0HMLz+zBi62a83CnVvIWAZ7FPZbZOS69vIOY=' 'sha256-wJcsW2lPXuocpwbtsMhKZid854vVzNJjA3j8HLskG/M='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tsuull.uz; connect-src 'self'; frame-src https://yandex.uz; worker-src 'self'; manifest-src 'self'; font-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+
+/schools/328/sw.js
+  Cache-Control: no-cache
