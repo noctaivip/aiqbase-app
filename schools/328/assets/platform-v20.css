@@ -63,3 +63,22 @@ input::placeholder,textarea::placeholder{color:var(--placeholder);opacity:1}
  .platform-mobile > .mobile-extra > a span{white-space:normal; overflow-wrap:anywhere;}
  .platform-mobile > .mobile-extra > a:hover,.platform-mobile > .mobile-extra > a:focus-visible{background:var(--soft);}
 }
+
+/* 22.3.3 - mobile navigation finish; desktop and popup layout unchanged. */
+@media screen and (max-width:900px){
+ .platform-mobile,.pref-dark .platform-mobile{
+  background:var(--surface,#fff);border-top:2px solid #087568;
+  box-shadow:0 -5px 20px rgba(18,62,74,.12);
+  padding:6px 4px calc(7px + env(safe-area-inset-bottom,0px));gap:2px;
+ }
+ .pref-dark .platform-mobile{border-top-color:var(--teal);box-shadow:0 -5px 20px rgba(0,0,0,.24)}
+ .platform-mobile>a,.platform-mobile>.mobile-more{border-radius:10px;min-height:52px;gap:3px;font-weight:600;transition:background-color .15s,color .15s}
+ .platform-mobile>a .ico{width:27px;height:27px;border-radius:8px}
+ .platform-mobile>a .ico svg{width:21px;height:21px}
+ .platform-mobile>a.active{background:var(--soft);color:var(--link);font-weight:800}
+ .platform-mobile>.mobile-more{background:var(--soft);color:var(--soft-on);border:1px solid var(--line);align-self:center;min-height:44px}
+ .platform-mobile>.mobile-more[aria-expanded=true]{background:var(--accent-fill);color:var(--accent-on);border-color:var(--accent-fill)}
+ .platform-mobile>a:focus-visible,.platform-mobile>.mobile-more:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}
+ footer,.app footer{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+}
+@media(prefers-reduced-motion:reduce){.platform-mobile>a,.platform-mobile>.mobile-more{transition:none}}
